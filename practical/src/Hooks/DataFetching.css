@@ -1,0 +1,11 @@
+.products-grid{
+  display:grid;
+  gap:1rem;
+  grid-template-columns:repeat(auto-fill,minmax(200px,1fr));
+}
+.products-grid .card{
+  transition:transform .15s ease-in;
+}
+.products-grid .card:hover{
+  transform:translateY(-4px);
+}
